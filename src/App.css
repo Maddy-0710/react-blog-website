@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f1f3f6;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Header */
+h1 {
+  background: linear-gradient(90deg, #1e1e1e, #333);
+  color: white;
+  padding: 20px;
+  margin: 0;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+/* Main container */
+.container {
+  width: 85%;
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+/* Blog Card */
+.blog-card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.blog-card h3 {
+  margin-top: 0;
+  color: #222;
+}
+
+.blog-card p {
+  line-height: 1.6;
+}
+
+/* Read more link */
+.blog-card a {
+  text-decoration: none;
+  color: #0066ff;
+  font-weight: 500;
+}
+
+.blog-card a:hover {
+  text-decoration: underline;
+}
+
+/* Inputs */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  background: #0066ff;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #004fcc;
+}
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+}
+/* Dark Mode */
+body.dark {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+body.dark h1 {
+  background: linear-gradient(90deg, #000, #1a1a1a);
+}
+
+body.dark .blog-card {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+}
+
+body.dark input,
+body.dark textarea {
+  background-color: #1e1e1e;
+  color: white;
+  border: 1px solid #444;
+}
+
+body.dark button {
+  background-color: #333;
+  color: white;
+}
